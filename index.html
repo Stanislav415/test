@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Маркетингові тести</title>
+  <meta name="description" content="Онлайн-тести для маркетологів: перевір свої знання з digital, SMM, PPC та аналітики." />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #f8fafc, #eef2f7);
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #3730a3;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 42px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #4b5563;
+      margin-bottom: 32px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 24px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 500;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #6366f1;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #4f46e5;
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: #1f2937;
+      border: 1px solid #e5e7eb;
+    }
+
+    .btn-secondary:hover {
+      background: #f9fafb;
+    }
+
+    .hero-card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    }
+
+    .hero-card h3 {
+      margin-bottom: 12px;
+    }
+
+    .hero-card p {
+      color: #6b7280;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 80px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: #6b7280;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 28px;
+      border-radius: 20px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card h4 {
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #6b7280;
+      font-size: 15px;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: #fff;
+      border-radius: 32px;
+      padding: 64px 32px;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 36px;
+      margin-bottom: 16px;
+    }
+
+    .cta p {
+      margin-bottom: 32px;
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: #9ca3af;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      header {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .actions {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <span class="badge">Для маркетологів</span>
+      <h1>Перевір свої знання у digital‑маркетингу</h1>
+      <p class="subtitle">Короткі та зрозумілі тести з SMM, PPC, SEO та аналітики. Без води, лише практика.</p>
+      <div class="actions">
+        <button class="btn btn-primary">Почати тест</button>
+        <button class="btn btn-secondary">Подивитись теми</button>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>Що ти отримаєш</h3>
+      <p>Швидку оцінку рівня знань, підказки по слабких місцях та розуміння, що прокачувати далі.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="section-title">
+      <h2>Напрямки тестів</h2>
+      <p>Обирай те, що актуально саме для тебе</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h4>SMM</h4>
+        <p>Контент, алгоритми соцмереж та робота з аудиторією.</p>
+      </div>
+      <div class="card">
+        <h4>PPC</h4>
+        <p>Google Ads, Meta Ads, ставки, CTR та оптимізація.</p>
+      </div>
+      <div class="card">
+        <h4>SEO</h4>
+        <p>Структура сайтів, ключові слова та органічний трафік.</p>
+      </div>
+      <div class="card">
+        <h4>Аналітика</h4>
+        <p>GA4, події, конверсії та маркетингові метрики.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Готовий перевірити себе?</h2>
+    <p>Тест займе не більше 10 хвилин</p>
+    <button class="btn btn-secondary">Розпочати зараз</button>
+  </section>
+
+  <footer>
+    © 2026 Маркетингові тести. Зроблено для практики.
+  </footer>
+
+</body>
+</html>
